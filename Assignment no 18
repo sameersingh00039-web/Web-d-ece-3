@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            college admission 2026
+        </title>
+    </head>
+    <body>
+        <H1 align="centre">ABC College Admission 2026 </H1>
+        <h2 align="centre"> <b>  courses and fees </b></h2>
+        <table border="5">
+            <thead align="centre"> available courses
+                
+                <tr>
+    <th>Course</th>
+    <th>Seats</th>
+    <th>Fees</th>
+                 </tr>
+
+            </thead>
+            <tbody>
+                <tr> 
+                <td> B.Tech ECE</td>
+                <td> 120 </td>
+                <td> ₹180,000</td>
+                </tr>
+                <tr> 
+                <td> BCA</td>
+                <td> 60 </td>
+                <td> ₹60,000</td>
+                </tr>
+            </tbody>
+            </table>
+        <hr>
+        <form>
+            Full name <input type="text" placeholder = "enter your name" required></input> <br>
+            <br>
+            Email <input type="email" placeholder = "enter your email" required></input> <br>
+            Course: <br>
+            <select> <option value="B.Tech Cse"> B.Tech ece </option>
+            <option value="BCA">BCA </option>
+            </select> <br>
+            Statement: <br>
+            <textarea name="statement" rows=5 cols=50></textarea> <br><br>
+            <input type="Submit" placeholder="Apply"></input>
+    
+        </form>
+        <hr>
+        
+    </body>
+</html>
