@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>assignment 10</title>
+</head>
+<body>
+
+  <h2><b>Image</b></h2>
+  <img 
+    src="https://upload.wikimedia.org/wikipedia/commons/1/13/USA-Harvard_University_Yard.jpg" 
+    height="200" 
+    width="200" 
+    alt="college campus">
+
+  <h2>Video</h2>
+  <video 
+    src="https://w3schools.com" 
+    height="200" 
+    width="200" 
+    controls 
+    autoplay 
+    muted 
+    loop>
+  </video>
+
+  <h2>Audio</h2>
+  <audio 
+    src="http://commondatastorage.googleapis.com/codeskulptor-demos/DDR_assets/Kangaroo_MusiQue_-_The_Neverwritten_Role_Playing_Game.mp3" 
+    controls 
+    autoplay>
+  </audio>
+
+  <h2>YouTube</h2>
+  <iframe 
+    src="https://youtube.com" 
+    height="250" 
+    width="150" 
+    title="embedded page">
+  </iframe> 
+
+</body>
+</html>
